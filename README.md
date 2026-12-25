@@ -2,4 +2,5 @@
 
 # Pierwsze co zrobiłem to utworzyłem folder projektu zaliczeniowego i zbudowałem środowisko pracy wzorując się na krokach, które robiliśmy na lekcji
 
-# 
+# Już na tym etapie instaluję diango tak jak było to rok temu
+
