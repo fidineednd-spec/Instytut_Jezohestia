@@ -15,3 +15,6 @@ Thumbs.db
 
 # Dane lokalne / poufne
 .env
+
+#dane z mojej bazy
+db.sqlite3
